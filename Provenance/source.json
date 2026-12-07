@@ -1,0 +1,15 @@
+{
+  "sherpaOnnx": {
+    "version": "1.12.20 (embedded binary version string)",
+    "upstream": "https://github.com/k2-fsa/sherpa-onnx",
+    "release": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.20",
+    "license": "Apache-2.0"
+  },
+  "onnxruntime": {
+    "version": "1.17.1 (embedded binary version string; ORT API 17)",
+    "upstream": "https://github.com/microsoft/onnxruntime",
+    "license": "MIT"
+  },
+  "origin": "Existing VGSpeechRuntime vendor XCFrameworks, copied unchanged. Original archive/build recipe not retained; upstream links identify projects and versions, not a claim of archive byte identity.",
+  "binaryHashes": "migration.json"
+}

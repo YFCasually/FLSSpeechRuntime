@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "originalPackage": "VGSpeechRuntime",
+  "minimumIOS": "17.0",
+  "binaryContent": "Unchanged byte-for-byte from the previously integrated local package; only distribution is changed.",
+  "artifacts": [
+    {
+      "framework": "onnxruntime.xcframework",
+      "archive": "onnxruntime.zip",
+      "sha256": "0b6d0d2d462ec9195cd6b915d33759937b5a416448a987bd6e639d1000b0b0bc",
+      "url": "https://github.com/YFCasually/FLSSpeechRuntime/releases/download/v0.1.0/onnxruntime.zip"
+    },
+    {
+      "framework": "sherpa-onnx.xcframework",
+      "archive": "sherpa-onnx.zip",
+      "sha256": "b01d9810aa80658d7a8d7261b30166c622008fe3ada373ff476719ca502a9432",
+      "url": "https://github.com/YFCasually/FLSSpeechRuntime/releases/download/v0.1.0/sherpa-onnx.zip"
+    }
+  ],
+  "vendorFileSHA256": {
+    "Vendor/LICENSE-onnxruntime.txt": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+    "Vendor/LICENSE-sherpa-onnx.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "Vendor/ThirdPartyNotices-onnxruntime.txt": "4f9e2bb7b4b407d710a68168615bbc6f70e3d7cc8ba9410fb6c65d92fa71accf",
+    "Vendor/onnxruntime.xcframework/Headers/coreml_provider_factory.h": "8a99cf4474102c35c3180b30932479e37c5b8753164c3e64e84aebb0e8e1544a",
+    "Vendor/onnxruntime.xcframework/Headers/cpu_provider_factory.h": "0de52d129c718c07ee71a16b4953d8d483df019746a11caad77a0650a2f4ed47",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_c_api.h": "7e47eb78563da119f740dc0ddfda96800e779e0bcbd169a9a49e9c10746c4cd5",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_cxx_api.h": "5cfb60c7222086b89724d3168267ab25af9951e15864bf54a8fdf7429b771021",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_cxx_inline.h": "d8b059c29ef378eee31c0b4d54347489a0e3abe1a4135c7a19c49b32661bfbc3",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_float16.h": "ecdcb4a53176c8b3bbcf674788fcf5ec923fb2b5c762c3f6cfb56fdb6c259aa1",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_run_options_config_keys.h": "25b0d8e767fc72d560532541537ac07d404a8bf94dffaf78f3069fc20240b76e",
+    "Vendor/onnxruntime.xcframework/Headers/onnxruntime_session_options_config_keys.h": "dacc5b8a417f9fe9dc9452255dabad408772e94d6d981d5fc463f90cf52f0438",
+    "Vendor/onnxruntime.xcframework/Info.plist": "69b7aa1c86a26d747d7518351ca980b1d9388b8893f7bf864157a0b864f283d2",
+    "Vendor/onnxruntime.xcframework/ios-arm64/libonnxruntime.a": "1a39b14823cccd95dc7a6abbe27266028c02a7385fd9c3042acbf2085cd313d2",
+    "Vendor/onnxruntime.xcframework/ios-arm64_x86_64-simulator/libonnxruntime.a": "9a81c91bcfd6a2e393eca83e262cc460c29ae8281ff2c18f9747112f79598ca1",
+    "Vendor/sherpa-onnx.xcframework/Info.plist": "1c4252cd9ebadf1942e555c97d9fdbf97d763bdbeb7775233a8341db8886a1a2",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64/Headers/cargs.h": "4e4bdb7b2b9838d50115fb32e214434041a126bdf7623a84e89d4e4b69fa1eba",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64/Headers/sherpa-onnx/c-api/c-api.h": "b575df36a35db0b384a708b05df968846af8c215ae5e9f3b76d35f31620d0ea3",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64/Headers/sherpa-onnx/c-api/cxx-api.h": "aec92f787adbb2f409dff63585258d0fee2ebb52c93b501e450170e7d40ae134",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64/libsherpa-onnx.a": "56c97f339839eccf1c729392013470dd5580ecffff07c2805df5c566f34b51f0",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64_x86_64-simulator/Headers/cargs.h": "4e4bdb7b2b9838d50115fb32e214434041a126bdf7623a84e89d4e4b69fa1eba",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64_x86_64-simulator/Headers/sherpa-onnx/c-api/c-api.h": "b575df36a35db0b384a708b05df968846af8c215ae5e9f3b76d35f31620d0ea3",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64_x86_64-simulator/Headers/sherpa-onnx/c-api/cxx-api.h": "aec92f787adbb2f409dff63585258d0fee2ebb52c93b501e450170e7d40ae134",
+    "Vendor/sherpa-onnx.xcframework/ios-arm64_x86_64-simulator/libsherpa-onnx.a": "5df9389d88c035971ae7ed9288fb256691e2ccf530b2ab2e8ff322b56f08dc49"
+  }
+}
